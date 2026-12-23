@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffffff">
+<title>朵日纳艺术馆</title>
+<meta name="description" content="走进鄂尔多斯朵日纳艺术馆，浏览展览档案，聆听画作与雕塑导赏，在线漫游三维展厅。">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preload" as="image" href="oil-D14-mobile.webp" media="(max-width: 680px)">
+<link rel="preload" as="image" href="oil-D14-medium.webp" media="(min-width: 681px) and (max-width: 1024px)">
+<link rel="preload" as="image" href="oil-D14-wide.webp" media="(min-width: 1025px)">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="museum.css"></head>
+<body>
+<div class="network" aria-label="艺术馆服务">
+<div class="networkRow"><a href="#p/tickets">购票与预约</a><a href="#p/join">加入会员</a><a href="#p/terrace">屋顶平台</a>
+<a class="dotlink" href="#">朵日纳艺术馆</a><a class="dotlink" href="#p/digital">数字展厅</a><a class="dotlink" href="#p/education">艺术教育</a><a class="dotlink" href="#p/metrion">元维构</a><a class="dotlink" href="#p/shop">线上艺术商店</a><a class="dotlink" href="#p/around">咖啡与周边</a>
+<a class="external" href="https://chuyiouart.com/yuanweigou/" target="_blank" rel="noopener noreferrer">元维构平台 ↗</a></div></div>
+<header><div class="bar wrap">
+<a class="brand" href="#" aria-label="朵日纳艺术馆首页"><span class="symbol" aria-hidden="true"><img src="sign.jpg" alt=""></span><span>朵日纳艺术馆<small>DORINA ART GALLERY</small></span></a>
+<div class="primaryNav"><a href="#exhibitions/now">展览</a><a href="#p/news">资讯</a><a href="#p/education">学习</a><a href="#p/digital">数字艺术馆</a><a href="#p/member">会员计划</a><a href="#p/partner">合作</a><a href="#p/about">关于本馆</a><a href="#p/collection">作品</a></div>
+<nav aria-label="参观服务">
+<button data-page="archive"><svg viewBox="0 0 24 24"><path d="M3 5h18v16H3zM3 10h18M7 2v6M17 2v6M7 15h6"/></svg><span>展览档案</span></button>
+<button class="online" data-front data-tour="0">三维漫游　↗</button>
+<button data-page="visit"><svg viewBox="0 0 24 24"><path d="M12 22Q4 13 4 9a8 8 0 1 1 16 0q0 4-8 13Z"/><circle cx="12" cy="9" r="3"/></svg><span>到馆</span></button>
+<button data-page="search" aria-label="搜索"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><span>搜索</span></button>
+</nav>
+<button class="floatMenu" data-page="menu" aria-label="菜单"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+</div></header>
+<section id="subpage" hidden></section>
+
+<main>
+<section id="hero" aria-label="油画选览">
+<button id="viewPainting" aria-label="查看完整画面《东方纽蓝地》"><img class="heroShot" id="feature" decoding="async" alt="东方纽蓝地" draggable="false" fetchpriority="high"></button>
+<div class="switch"><button id="prev" aria-label="上一张">‹</button><button id="next" aria-label="下一张">›</button></div>
+</section>
+<div class="pager"><button id="heroRead">读这幅画</button><button id="allRead" data-library>画作导赏</button><button id="pause" aria-label="暂停轮播">Ⅱ</button><span id="counter" hidden>01</span><div id="dots"><button class="active" aria-label="第一件"></button><button aria-label="第二件"></button><button aria-label="第三件"></button></div></div>
+
+<section class="wrap zone" id="morning" aria-label="每日艺术早报"></section>
+<div id="rdFeature"></div>
+<section class="posters wrap zone"><div class="headline"><h2>展览</h2><button class="more" data-page="archive">往届展览　→</button></div><div class="pair">
+<button data-page="schedule"><span class="poster"><img id="wallShot" alt="展墙上的夕阳与高架桥" loading="lazy"></span><small>线上预展</small><b>东方控股集团三十周年展</b></button>
+<button data-front data-tour="0"><span class="poster"><img loading="lazy" decoding="async" src="hall.jpg" alt="展厅实景模型"></span><small>常设空间</small><b>朵日纳艺术馆 · 三维漫游</b></button>
+<button data-page="archive"><span class="poster"><img loading="lazy" decoding="async" src="archive.jpg" alt="朵日纳艺术馆开馆展现场"></span><small>展览档案</small><b>查询往届展览</b></button></div>
+</section>
+
+<section class="wrap duo zone" id="learn">
+<div><div class="headline"><h2>艺术教育</h2><span>ART EDUCATION</span></div>
+<button class="row" data-page="kids">我的画，转过身来<small>《长毛》立体创作与包装设计</small></button>
+<button class="row" data-page="classroom">雕塑观察课<small>一次看展练习</small></button>
+<button class="row" data-page="schools">学校研学<small>团体导览与创作</small></button>
+</div>
+<div><div class="headline"><h2>艺术馆项目</h2><span>PROGRAMMES</span></div>
+<button class="row" data-page="partner">机构合作<small>班级展览与艺术市集</small></button>
+<button class="row" data-page="member">艺术馆之友<small>个人与机构会员</small></button>
+<button class="row" data-page="archive">往届展览<small>按年份、地点与艺术家查询</small></button>
+</div></section>
+<section class="zone wrap discovery"><div class="headline"><h2>探索艺术馆</h2></div><div class="explore">
+<a href="#p/metrion"><img src="edu-forward.jpg" alt="《前方》林间红伞的立体作品与包装" loading="lazy"><b>元维构 · 从画纸到立体</b><span>《前方》包装设计与制作过程　→</span></a>
+<a href="#p/terrace"><img src="lobby.jpg" alt="朵日纳艺术馆公共空间" loading="lazy"><b>屋顶平台与周边</b><span>了解东胜万达展址和周边设施　→</span></a>
+<a href="#p/member"><img loading="lazy" src="opening.jpg" alt="艺术馆观众"><b>艺术馆之友</b><span>对比 99 元与 199 元线上年卡　→</span></a></div></section>
+</main>
+<section hidden id="exhibitions" aria-label="展览与活动">
+<div class="tabs"><a href="#" class="homeBack">← 首页</a><a href="#exhibitions/now">当前与即将展出</a><a href="#exhibitions/past">往届展览</a><a href="#exhibitions/other">巡展与馆外合作</a></div>
+<h1 class="inside" id="archiveTitle">往届展览</h1>
+<form id="filters"><div class="inside">
+<b>查询展览</b>
+<label>年份<select name="year" id="year"></select></label>
+<label>类别<select name="type" id="type"></select></label>
+<label>地点<select name="place" id="place"></select></label>
+<input type="search" name="query" aria-label="关键词" placeholder="搜索展名、艺术家、地点">
+</div></form>
+<div class="inside" id="listing"></div>
+</section>
+
+<footer><div class="wrap"><a class="brand" href="#"><span class="symbol" aria-hidden="true"><img src="sign.jpg" alt=""></span><span>朵日纳艺术馆<small>DORINA ART GALLERY</small></span></a><div>中国 · 鄂尔多斯<small>Ordos, China</small></div><button data-page="archive">展览档案</button><button data-page="visit">到馆地图</button><button data-page="about">关于本馆</button><button data-page="menu">全站目录</button><a href="#p/shop">线上艺术商店</a><a href="#p/english">English</a><a href="#" class="seal" aria-label="返回顶部">↑</a></div></footer>
+<dialog id="sheet"><button class="close" aria-label="关闭">×</button><article></article></dialog>
+<section id="tour" hidden aria-label="三维展厅">
+<div id="stage"></div><div class="tbar"><button id="exit">← 返回上页</button><button id="readWall">画作导赏</button><button id="webVR" hidden>进入 VR</button><button id="skylight">主厅天光</button><button id="tickets">售票处</button><button id="foyer">文创区</button><button id="metrionBtn">元维构</button><button id="field">现场资料</button><button id="mapBtn">导览</button><button id="quality">画质 · 自动</button><button id="full" aria-label="全屏">⛶</button></div>
+<div id="cinema" hidden role="group" aria-label="侧厅投影 · 两条路全长试剪">
+<strong>《两条路》<small>全长试剪</small></strong><button id="cinePlay" type="button">暂停</button>
+<input type="range" id="cineSeek" aria-label="影片进度" disabled min="0" max="544" step="0.1" value="0">
+<span id="cineTime">0:00 / 9:04</span><button id="cineSound" type="button" aria-pressed="false">影片声音 · 关</button></div>
+<div class="soundBar"><button id="ambient" aria-pressed="true">环境音 · 开</button><button id="music" aria-pressed="false" title="选择本机音乐，仅在本次漫游中播放">音乐 · 关</button><input type="file" id="track" accept="audio/*" hidden></div><div id="loading" role="status">正在打开展厅…</div>
+<div id="hint">拖动环顾 · 方向键移动 · 点击雕塑近看</div>
+<div id="joy" aria-label="移动摇杆"><i></i></div>
+<div id="tourfoot"><button id="back" aria-label="上一件">‹</button><button id="caption"></button><button id="forward" aria-label="下一件">›</button><button id="orbit">环绕近看</button></div>
+<div id="plan" hidden><div class="topline"><b>展厅导览</b><button id="fold" aria-label="关闭导览">×</button></div><canvas id="map" width="560" height="486"></canvas><button id="lowMode">画质 · 自动</button><div id="zones"></div><div id="locations"></div></div>
+</section>
+<script src="museum.js"></script>
+</body></html>
