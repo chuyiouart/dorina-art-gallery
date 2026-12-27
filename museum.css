@@ -816,7 +816,7 @@ article .bronzeLook{padding:8px 16px;border-left:2px solid #a34824;color:#78412a
 .posters.zone .headline,#learn .headline,.zone.discovery .headline{display:flex;justify-content:space-between;align-items:center;padding-bottom:13px;border-bottom:2px solid #101127;margin:0 0 22px}
 .posters.zone .headline .more{position:static;color:#bc103d;font-size:15px}
 #morning.zone,.posters.zone,#learn.zone,.zone.discovery{padding-top:clamp(42px,5vw,78px);margin-top:0}
-#subpage:is([data-screen=world],[data-screen=domestic],[data-screen=news]){padding-top:clamp(26px,3.2vw,46px)}
+@media(min-width:761px){#subpage:is([data-screen=world],[data-screen=domestic],[data-screen=news]){padding-top:clamp(76px,7vw,124px)}}
 #subpage:is([data-screen=world],[data-screen=domestic]) h1{font:600 clamp(32px,3.3vw,50px)/1.32 "Songti SC",STSong,SimSun,serif;margin:28px 0 12px}
 .pressStamp{padding-bottom:15px;border-bottom:2px solid var(--ink)}
 .pressRead .pressIndex{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:0 30px;border-bottom:1px solid var(--line);padding:6px 0;margin:0;font:500 15px/1.45 sans-serif}
