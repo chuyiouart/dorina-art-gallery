@@ -788,5 +788,86 @@ article .bronzeLook{padding:8px 16px;border-left:2px solid #a34824;color:#78412a
  .live.groupCover div{padding:6% 7% 8%}
 }
 
+/* News typography and section rhythm */
+.pressDesk,.pressRead{--ink:#101127;--ruby:#bc103d;--line:#dcd9d5;color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.pressDesk a,.pressRead a{color:inherit;text-decoration:none}
+.pressHead,.pressLink,.pressStamp,.pressSources{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pressHead{border-bottom:2px solid var(--ink);padding:0 0 14px}
+.pressHead h2,#subpage .pressHead h2,.posters.zone .headline h2,#learn .headline h2,.zone.discovery .headline h2{font:700 clamp(23px,2.1vw,34px)/1.35 sans-serif;color:#101127;margin:0}
+.pressHead time,.pressStamp time{font:500 clamp(13px,1.1vw,16px)/1.4 Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.045em}
+.pressPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,80px)}
+.pressPair>section{display:flex;flex-direction:column;min-width:0}
+.pressLink{padding:20px 0 15px}
+.pressLink h3{font:700 clamp(19px,1.54vw,25px)/1.5 sans-serif;margin:0}
+.pressLink span,.pressRead .pressStamp a,.pressRead .pressSources a,.pressRead .pressPast a,.pressLine span,.pressPlace,.pressIndex span{font-size:14px;color:var(--ruby);font-weight:600}
+.pressHero{display:block;flex:1;padding-bottom:18px}
+.pressVisual{margin:0;min-width:0}
+.pressHero .pressVisual,.pressStory .pressVisual button{display:block;width:100%;overflow:hidden;background:#f6f3ef;border:0;padding:0;aspect-ratio:16/9}
+.pressHero img,.pressStory .pressVisual button img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.pressHero .pressPlace{margin:16px 0 5px}
+.pressHero strong,.pressCopy h2,.pressPast h3{font-family:"Songti SC",STSong,"Noto Serif CJK SC",SimSun,serif}
+.pressHero strong{display:block;font-size:clamp(21px,1.83vw,30px);line-height:1.45;text-wrap:pretty}
+.pressHero p,#subpage .pressHero p{font-size:16px;line-height:1.8;color:#454557;margin:8px 0 0}
+.pressLine{display:grid;grid-template-columns:3em minmax(0,1fr) auto;align-items:baseline;gap:8px;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
+.pressLine:last-child{border-bottom:1px solid var(--line)}
+.pressLine b{font-weight:500}.pressLine i{font-style:normal}
+.pressDesk a:hover,.pressRead a:hover{color:var(--ruby);text-decoration:underline;text-underline-offset:4px}
+.pressDesk a:focus-visible,.pressRead :is(a,button,summary):focus-visible{outline:2px solid var(--ruby);outline-offset:3px}
+.posters.zone .headline,#learn .headline,.zone.discovery .headline{display:flex;justify-content:space-between;align-items:center;padding-bottom:13px;border-bottom:2px solid #101127;margin:0 0 22px}
+.posters.zone .headline .more{position:static;color:#bc103d;font-size:15px}
+#morning.zone,.posters.zone,#learn.zone,.zone.discovery{padding-top:clamp(42px,5vw,78px);margin-top:0}
+#subpage:is([data-screen=world],[data-screen=domestic],[data-screen=news]){padding-top:clamp(26px,3.2vw,46px)}
+#subpage:is([data-screen=world],[data-screen=domestic]) h1{font:600 clamp(32px,3.3vw,50px)/1.32 "Songti SC",STSong,SimSun,serif;margin:28px 0 12px}
+.pressStamp{padding-bottom:15px;border-bottom:2px solid var(--ink)}
+.pressRead .pressIndex{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:0 30px;border-bottom:1px solid var(--line);padding:6px 0;margin:0;font:500 15px/1.45 sans-serif}
+.pressIndex a{display:flex;align-items:center;min-height:44px;gap:10px}
+.pressStory{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:clamp(26px,4vw,70px);padding:clamp(30px,3.2vw,54px) 0;scroll-margin-top:68px;outline:none;border-bottom:1px solid var(--line)}
+.pressStory.pressText{display:block}
+.pressStory .pressVisual button{height:auto;cursor:zoom-in;border-radius:0}
+.pressStory:not(:first-of-type) .pressVisual button{aspect-ratio:auto}
+.pressStory:not(:first-of-type) .pressVisual button img{height:auto}
+.pressVisual figcaption,.pressRoll span{display:block;font-size:13px;line-height:1.7;color:#63606a;margin-top:9px}
+.pressPlace,.pressWhen{font-size:14px;line-height:1.65}
+.pressWhen{color:#666372}
+#subpage .pressCopy h2{font-size:clamp(24px,2.15vw,35px);font-weight:700;margin:8px 0;color:var(--ink);text-wrap:pretty}
+#subpage .pressCopy p,#subpage .pressPast p{font-size:clamp(16px,1.22vw,18px);line-height:1.85;margin:13px 0;color:#303041}
+.pressCopy aside{border-left:2px solid var(--ruby);padding-left:14px;margin:18px 0;line-height:1.8;font-size:15px}
+.pressCopy aside b{margin-right:12px;color:var(--ruby)}
+.pressSources{justify-content:flex-start;gap:0 22px}
+.pressSources a,.pressStamp a,.pressRoll summary,.pressPast summary{display:inline-flex;align-items:center;min-height:44px}
+.pressRoll summary,.pressPast summary{list-style:none;cursor:pointer;font-weight:600;font-size:15px;gap:14px}
+.pressRead summary::-webkit-details-marker{display:none}
+.pressRead summary:before{content:'＋';color:var(--ruby)}.pressRead details[open] summary:before{content:'−'}
+.pressRoll div{overflow:auto;direction:rtl;overscroll-behavior-x:contain}
+.pressRoll div img{height:clamp(190px,24vw,305px);width:auto;max-width:none;display:block}
+.pressPast{padding:18px 0;border-bottom:1px solid var(--line)}
+.pressPast section{padding:24px 0;border-top:1px solid var(--line)}.pressPast h3{font-size:22px;margin:8px 0}
+@media(min-width:701px) and (max-width:1000px){
+ .pressLine{font-size:15px;gap:5px;grid-template-columns:2.3em 1fr auto}
+ .pressStory{grid-template-columns:minmax(0,39%) minmax(0,1fr);gap:22px}
+ .pressRead .pressIndex{gap:0 17px;font-size:14px}
+ .pressStory .pressVisual{align-self:start}
+}
+@media(max-width:700px){
+ .pressPair,.pressStory{grid-template-columns:100%;gap:18px}
+ .pressPair{gap:15px}.pressLink{padding:16px 0 11px}
+ .pressHead{gap:6px;padding-bottom:10px}.pressHead time{font-size:12px;letter-spacing:0}
+ .pressLine{font-size:15px;grid-template-columns:2.3em minmax(0,1fr) auto;gap:6px}
+ .pressStamp{padding:0 0 4px;gap:6px}
+ .pressIndex a{min-height:44px}
+ .pressRead .pressIndex{display:grid;grid-template-columns:1fr;padding:4px 0}
+ .pressIndex a+a{border-top:1px dotted var(--line)}
+ .pressStory{padding:25px 0;scroll-margin-top:60px}
+ .pressStory .pressVisual{max-width:480px;margin:auto;width:100%}
+ .pressVisual figcaption{margin-top:7px;font-size:12px}
+ .pressPlace,.pressWhen{font-size:13px}
+ #subpage .pressCopy h2{margin:6px 0}
+ .pressSources{gap:0 14px}
+ .pressRead .pressSources a,.pressRead .pressStamp a,.pressPast summary{font-size:14px}
+ .pressPast summary{gap:6px}
+ #subpage:is([data-screen=world],[data-screen=domestic],[data-screen=news]) .sectionNav{column-gap:14px}
+ #subpage:is([data-screen=world],[data-screen=domestic]) h1{margin:20px 0 0}
+}
+
 #stage:empty{background:#f7f4ef url(hall.jpg) center/cover no-repeat} #tour #loading{max-width:92vw} @media(pointer:coarse){.sectionNav a,.filterline button{min-height:44px;display:inline-flex;align-items:center}}
 @media(min-width:1101px){.pager #allRead{right:64px}} @media(max-width:760px){.bar .floatMenu{width:44px;height:44px}}
